@@ -271,10 +271,13 @@ footer{border-top:1px solid #ffffff24}
  .hero{background:linear-gradient(#2a1125,#3a182e 50%,#4e2038 78%,#6b2a3f)}
  .hills path:nth-child(1){fill:#b14c4b}.hills path:nth-child(2){fill:#5c213c}
 }
+.press{display:grid;place-items:center;aspect-ratio:16/10;margin-bottom:14px;background:var(--plum);color:var(--apricot);font:400 28px/1.1 var(--fine);font-variation-settings:"opsz" 22}
+.cover:only-of-type{grid-column:span 2;aspect-ratio:auto;min-height:340px;padding:32px 34px 28px}.cover:only-of-type h3{font-size:clamp(25px,2.5vw,36px);max-width:15em}
+@media(max-width:600px){.cover:only-of-type{min-height:290px;padding:24px 22px 20px}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><b>Ritesh Chauhan</b><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button><div class="links" id="links"><a href="#journey">Journey</a><a href="#media">Media</a><a href="#ideas">Ideas</a><a href="#man">The man</a><a class="cta" href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><b>Ritesh Chauhan</b><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button><div class="links" id="links"><a href="#journey">Journey</a><a href="#media">Media</a><a href="#publications">Publications</a><a href="#man">The man</a><a class="cta" href="#contact">Contact</a></div></nav>
 
 <header class="hero">
  <svg class="chakra" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="100" cy="100" r="14" fill="currentColor"/><g fill="currentColor"><path transform="rotate(0 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(15 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(30 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(45 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(60 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(75 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(90 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(105 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(120 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(135 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(150 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(165 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(180 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(195 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(210 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(225 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(240 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(255 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(270 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(285 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(300 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(315 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(330 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/><path transform="rotate(345 100 100)" d="M100 88 L102.6 50 L100 12 L97.4 50z"/></g></svg>
@@ -294,7 +297,7 @@ footer{border-top:1px solid #ffffff24}
 
 <section class="band media" id="media"><div class="in"><h2>Media and appearances</h2><div id="lead"></div><div class="head"><div class="arrows"><button class="round" id="prev" type="button" aria-label="Previous media">&#8592;</button><button class="round" id="next" type="button" aria-label="More media">&#8594;</button></div></div><div class="rail" id="rail" tabindex="0" role="region" aria-label="Media appearances"></div></div></section>
 
-<section class="band ideas" id="ideas"><div class="in"><div class="covers"><div class="intro"><h2>Ideas in print</h2><p>Insurance that reaches the last farmer, and what it takes to build it.</p><div class="chips" id="chips"></div></div></div><button class="more" id="more" type="button" hidden>Show all</button></div></section>
+<section class="band ideas" id="publications"><div class="in"><div class="covers"><div class="intro"><h2>Publications</h2><div class="chips" id="chips"></div></div></div><button class="more" id="more" type="button" hidden>Show all</button></div></section>
 
 <section class="band man" id="man"><div class="in">
  <div class="story"><div><h2>Know the man</h2><p class="plato">"The measure of a man is what he does with power." <span>Plato</span></p>
@@ -325,9 +328,10 @@ const lead=[ // the large feature in Media: his words, caption, image, link
 ['"Public service is rarely about the loudest voice in the room. It is about listening carefully, finding common ground, and staying the course for the larger good."','With <span style="white-space:nowrap">Ban Ki-moon</span>, former Secretary-General of the United Nations, at Harvard Kennedy School',A+'media-ban-ki-moon-Cm1bsl4z.jpg','https://www.linkedin.com/feed/update/urn:li:activity:7516670676712345600/']];
 
 /* MEDIA: add each new appearance as one line at the top. */
-const media=[ // label, title, image, link
+const media=[ // label, title, image, link, publication name (shown when there is no image)
 ['Panel, Harvard RCC','Governing Emerging Technologies: Challenges for Democracy and Human Rights',A+'media-rcc-panel-with-slide-DqOv-2Mh.jpg','https://rcc.harvard.edu/event/governing-emerging-technologies-challenges-democracy-and-human-rights'],
 ['Panel, YouTube','Evaluating Crop Insurance as Climate Policy',A+'media-pmfby-webinar-CrFovzdr.png','https://www.youtube.com/watch?v=V-fgeHSllpA'],
+['Interview, February 2026','India Should Move Toward Productivity-Linked Livestock Insurance','','https://agrospectrumindia.com/e-magazine','AgroSpectrum'],
 ['LinkedIn post','With ₹300 Crore Plan, Himachal Pradesh Boosts Dairy Sector',A+'media-hp-dairy-b5n6Ilox.jpg','https://www.linkedin.com/posts/ritesh-chauhan-58bb3646_with-rs-300-crore-plan-himachal-pradesh-activity-7448176743984824320-Bqlp'],
 ['Interview, YouTube','Policy Reform Insights',Y+'uXNt06qChLg/maxresdefault.jpg','https://www.youtube.com/watch?v=uXNt06qChLg'],
 ['Video, YouTube',"'Pehel' Scheme for Pastoralists",A+'media-pehel-C23A1hxw.jpg','https://www.youtube.com/watch?v=mvVC_hL7IAA'],
@@ -338,9 +342,8 @@ const media=[ // label, title, image, link
 ['Post, X','NAFED 66th Annual General Body Meeting',A+'media-nafed-DCcSk4wU.jpg','https://x.com/nafedindia/status/1705194687156359262'],
 ['Post, NAFED','NAFED Holds 67th AGM, Earns Highest-Ever Profit Since Its Inception',A+'media-nafed-67th-BbRljDxV.png','https://www.indiancooperative.com/nafed/nafed-holds-67th-agm-earns-highest-ever-profit-since-its-inception/']];
 
-/* IDEAS IN PRINT: newest first. Each line becomes a cover. Filter buttons appear once there are more than 4 items of different kinds, such as 'Paper'. */
+/* PUBLICATIONS: his own papers and articles only, newest first. Press about him goes in media. Each line becomes a cover. Filter buttons appear once there are more than 4 items of different kinds, such as 'Paper'. */
 const print=[ // kind, date, title, publication, link
-['Interview','February 2026','India Should Move Toward Productivity-Linked Livestock Insurance','AgroSpectrum, page 28','https://agrospectrumindia.com/e-magazine'],
 ['By Ritesh Chauhan','November 2025','National Livestock Insurance: The Next Rural Revolution','The Hindu Business Line','https://www.thehindubusinessline.com/economy/agri-business/national-livestock-insurance-the-next-rural-revolution/article70281351.ece']];
 
 const stops=[ // year, title, text, result, x%, y%
@@ -370,13 +373,13 @@ $('crest').src=SHIELD;
 /* Media carousel */
 const rail=$('rail');
 $('lead').innerHTML=lead.map(m=>`<a class="feature" href="${m[3]}" target="_blank" rel="noopener"><img src="${m[2]}" alt="Ritesh Chauhan with Ban Ki-moon"><div><h3>${m[0]}</h3><p>${m[1]}</p><b>Read his post</b></div></a>`).join('');
-rail.innerHTML=media.map(m=>`<a class="card" href="${m[3]}" target="_blank" rel="noopener"><img loading="lazy" src="${m[2]}" alt=""><small>${m[0]}</small><h3>${m[1]}</h3></a>`).join('');
+rail.innerHTML=media.map(m=>`<a class="card" href="${m[3]}" target="_blank" rel="noopener">${m[2]?`<img loading="lazy" src="${m[2]}" alt="">`:`<i class="press">${m[4]}</i>`}<small>${m[0]}</small><h3>${m[1]}</h3></a>`).join('');
 const slide=d=>rail.scrollBy({left:d*rail.clientWidth*.75,behavior:calm?'auto':'smooth'});
 $('prev').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
 const ends=()=>{$('prev').disabled=rail.scrollLeft<8;$('next').disabled=rail.scrollLeft+rail.clientWidth>rail.scrollWidth-8};
 rail.addEventListener('scroll',ends,{passive:true});addEventListener('resize',ends);ends();
 
-/* Ideas in print: covers with a ridge drawn from each title */
+/* Publications: covers with a ridge drawn from each title */
 let kind='All',open=false;
 const kinds=['All',...new Set(print.map(p=>p[0]))],max=6;
 const art=s=>{let n=[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))%9973,7);const r=()=>(n=(n*171+11)%9973)/9973;
