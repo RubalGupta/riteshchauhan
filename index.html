@@ -259,11 +259,11 @@ footer{border-top:1px solid #ffffff24}
  .burger[aria-expanded=true] i:nth-child(1){transform:translateY(8px) rotate(45deg)}
  .burger[aria-expanded=true] i:nth-child(2){opacity:0}
  .burger[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
- .links{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 68px);overflow-y:auto;background:var(--plum);padding:4px max(5vw,20px) 28px;box-shadow:0 24px 40px #0006;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
- .burger[aria-expanded=true]+.links{visibility:visible;opacity:1;transform:none}
- .links a:not(.cta){font:400 25px/1.2 var(--fine);padding:17px 0;border-bottom:1px solid #ffffff24}
+ .links{display:flex;flex-direction:column;position:absolute;top:100%;right:0;width:min(50vw,230px);height:calc(100vh - 68px);height:calc(100dvh - 68px);overflow-y:auto;background:var(--plum);padding:14px 24px 28px;border-left:1px solid #ffffff1f;box-shadow:-18px 0 40px #0005;visibility:hidden;clip-path:inset(0 0 0 100%);transition:clip-path .3s ease,visibility .3s}
+ .burger[aria-expanded=true]+.links{visibility:visible;clip-path:inset(0 0 0 -40px)}
+ .links a:not(.cta){font-size:16px;line-height:1.3;padding:13px 0;border-bottom:1px solid #ffffff1a}
  nav .links a[href="#man"]{margin-left:0}
- .links .cta{align-self:flex-start;margin-top:24px;padding:12px 28px!important}
+ .links .cta{align-self:flex-start;margin-top:20px;font-size:15px;padding:8px 18px!important}
 }
 @media(prefers-reduced-motion:reduce){.burger i,.links{transition:none}}
 </style>
